@@ -1,0 +1,10 @@
+Bizora AI visual redesign layer
+
+What changed:
+- Added a global premium motion and depth stylesheet (client/src/styles/3d-motion.css)
+- Imported the new stylesheet after the original styles so it enhances existing UI without replacing core styles
+- Added floating hero blob motion, refined hover depth, product image zoom, reveal animation, focus effects, modal lift, and reduced-motion accessibility support
+
+Original pages, React components, backend, and existing business logic are preserved.
+
+Run the app using the project's existing dev.py instructions.
